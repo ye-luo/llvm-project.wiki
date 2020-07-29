@@ -7,9 +7,9 @@ micro steps in omptarget.
 5. transfer D2H
 6. create dependency out. record events.
 7. exit data region. decrease reference counting, delete first-private array items.
- 
-*) target: 1, q_start, 2-6, q_stop, 7
-*) target data:. 1, q_start, 2-3, q_stop, host region, q_start, 5, 6, q_stop, 7
-*) target enter data: 1, q_start, 2-3, 6 q_stop
-*) target exit data: 1, q_start, 3, 5-6, q_stop, 7
-*) target update 1, q_start, 2-3, 5-6, q_stop, 7
+
+* target: 1, q_start, 2-6, q_stop, 7
+* target data:. 1, q_start, 2-3, q_stop, host region, q_start, 5, 6, q_stop, 7
+* target enter data: 1, q_start, 2-3, 6 q_stop
+* target exit data: 1, q_start, 3, 5-6, q_stop, 7
+* target update 1, q_start, 2-3, 5-6, q_stop, 7
