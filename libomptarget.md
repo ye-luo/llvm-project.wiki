@@ -15,4 +15,7 @@ In nowait case,
 * target exit data: 1, q_start, 2, 5-6, q_stop, 7
 * target update 1, q_start, 2-3, 5-6, q_stop, 7
 
-Without nowait, remove step 2 and 6.
+Without nowait, remove step 2 and 6 from above.
+
+q_start must be before 2.
+q_stop must be after 6.
