@@ -10,7 +10,7 @@ micro steps in omptarget.
 
 Rules:
 * q_start must be before 2.
-* q_stop must be after 6.
+* q_stop must be after 6. it also includes a sync.
 
 Decompose target constructs:
 
@@ -21,4 +21,4 @@ In nowait case,
 * target exit data: 1, q_start, 2, 5-6, q_stop, 7
 * target update 1, q_start, 2-3, 5-6, q_stop, 7
 
-Without nowait clause and depdency, remove step 2 and 6 and sync before q_stop.
+Without nowait clause and depdency, remove step 2 and 6.
