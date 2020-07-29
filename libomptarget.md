@@ -21,4 +21,4 @@ In nowait case,
 * target exit data: 1, q_start, 2, 5-6, q_stop, 7
 * target update 1, q_start, 2-3, 5-6, q_stop, 7
 
-Without nowait clause and depdency, remove step 2 and 6.
+Without nowait clause and depdency, remove step 2 and 6 and sync before q_stop.
