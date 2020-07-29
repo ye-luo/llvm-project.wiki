@@ -1,7 +1,7 @@
 micro steps in omptarget.
 
 1. Enter data region. map handling, allocate memory and increase reference counting. Generate H2D and D2H pair lists, first-private array list.
-2. Resolve dependency in. wait events
+2. Resolve dependency in. wait for events
 3. Transfer H2D
 4. Launch kernel
 5. Transfer D2H
