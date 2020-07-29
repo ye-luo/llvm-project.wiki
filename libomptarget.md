@@ -12,7 +12,7 @@ Rules:
 * q_start must be before 2.
 * q_stop must be after 6 and before 7. it also includes a sync.
 
-Q1: should 1 and 2 be swapped.
+Q1: Do we need to swap 1 and 2 ?
 
 Decompose target constructs:
 
