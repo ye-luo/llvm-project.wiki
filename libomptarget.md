@@ -8,14 +8,15 @@ micro steps in omptarget.
 6. Create dependency out. record events.
 7. Exit data region. decrease reference counting, delete first-private array items.
 
+Rules:
+* q_start must be before 2.
+* q_stop must be after 6.
+
+Decompose target constructs:
+
 In nowait case,
 * target: 1, q_start, 2-6, q_stop, 7
 * target data:. 1, q_start, 2-3, q_stop, host region, q_start, 5, 6, q_stop, 7
 * target enter data: 1, q_start, 2-3, 6 q_stop
 * target exit data: 1, q_start, 2, 5-6, q_stop, 7
 * target update 1, q_start, 2-3, 5-6, q_stop, 7
-
-Without nowait, remove step 2 and 6 from above.
-
-q_start must be before 2.
-q_stop must be after 6.
