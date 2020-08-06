@@ -10,7 +10,7 @@ micro steps in omptarget.
 Rules:
 
 * q_start must be before 1. because some dependency may be enqueued.
-* q_stop must be before 6. transfers triggered by refcount 1->0 can just call the blocking memcopy. it also includes a sync.
+* q_stop must be before 6. it also includes a sync. transfers triggered by refcount 1->0 can just call the blocking memcopy.
 
 Decompose target constructs:
 
